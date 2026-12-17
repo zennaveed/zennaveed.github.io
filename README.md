@@ -8,10 +8,11 @@ A minimal, responsive personal portfolio built with plain HTML, CSS, and JavaScr
 - `styles.css` — colours, layout, responsive styles, and decorative graphics styling
 - `script.js` — mobile navigation, current footer year, and subtle scroll reveals
 - `assets/favicon.svg` — simple monogram favicon
+- GitHub profile photo — loaded automatically from `https://github.com/zennaveed.png`
 
 ## Edit the portfolio
 
-Most edits can be made directly in `index.html`:
+Most edits can be made directly in `index.html`. The circular profile photo is linked to your public GitHub avatar, so it updates when you change your GitHub profile picture. To use a different image, replace the `src` on the `.profile-avatar` image with a local path such as `assets/profile.jpg`.
 
 1. Update the introduction and About section.
 2. Edit the two project cards under `Selected Work`.
